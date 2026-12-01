@@ -2,6 +2,11 @@
 
 An AI-powered Smart Farming Dashboard built using Python, Machine Learning, and Streamlit to help farmers make better agricultural decisions through crop yield prediction and intelligent farming recommendations.
 
+## 🚀 Live Demo
+
+Experience the Smart Farming Dashboard here:
+
+🌱 **[Launch Smart Farming Application](https://smart-farming-dashboard-yr493qdf9vv6utjffdhuer.streamlit.app/)**
 ## 📌 Project Overview
 
 Agriculture plays an important role in our economy. Farmers often face challenges in selecting suitable crops, fertilizers, and farming resources based on soil and environmental conditions.
